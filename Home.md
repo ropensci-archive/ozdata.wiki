@@ -28,4 +28,6 @@ We envision a set of packages that streamline the process of finding, accessing 
 -- Get dataset: Download and process a dataset, manipulating it to be as useful as possible, possibly -
 applying a known standard.
 - Known dataservices: Wrappers around web APIs (such as ABS.Stat)
--- Query 
+-- Query
+
+- Preview: Download, process, do whatever required to generate a visualisation.
