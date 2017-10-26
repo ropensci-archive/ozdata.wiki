@@ -25,7 +25,7 @@ We envision a set of packages that streamline the process of finding, accessing 
 - Generic datasets: (Things that work on thousands of different datasets)
  - Get tabular dataset: Download, unzip and lightly process some generic dataset that is ultimately a table
 - Known datasets: (Things that are individually implemented on a handful of particular datasets)
--- Get dataset: Download and process a dataset, manipulating it to be as useful as possible, possibly -
+ - Get dataset: Download and process a dataset, manipulating it to be as useful as possible, possibly -
 applying a known standard.
 - Known dataservices: Wrappers around web APIs (such as ABS.Stat)
  - Query
